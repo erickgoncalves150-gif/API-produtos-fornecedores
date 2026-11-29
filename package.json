@@ -1,0 +1,23 @@
+{
+  "name": "api-produtos-fornecedores",
+  "version": "1.0.0",
+  "description": "API REST de Produtos e Fornecedores com Node.js, Express e MySQL",
+  "type": "module",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": [
+    "api",
+    "express",
+    "mysql",
+    "senai"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "mysql2": "^3.14.1"
+  }
+}
